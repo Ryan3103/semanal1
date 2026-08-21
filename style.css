@@ -1,0 +1,36 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+img {
+    height: 300px;
+    width: 300px;
+    transition: .2s;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+li {
+    list-style: none;
+}
+
+p {
+    max-width: 500px;
+}
+
+ul {
+    padding: 1rem;
+    border-radius: .5rem;
+    box-shadow: 0 0 5px black;
+    transition: .2s;
+}
+
+ul:hover {
+    background-color: rgb(235, 200, 2);
+    transform: scale(1.05);
+}
